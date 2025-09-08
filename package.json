@@ -1,0 +1,15 @@
+{
+  "name": "watchtower-poc",
+  "version": "1.0.0",
+  "description": "End‑to‑end proof of concept for the WatchTower compliance platform.",
+  "private": true,
+  "scripts": {
+    "start": "node server/index.js",
+    "postinstall": "cd server && npm install"
+  },
+  "engines": {
+    "node": ">=14"
+  },
+  "author": "",
+  "license": "MIT"
+}
