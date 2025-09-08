@@ -4,7 +4,7 @@
   "description": "End‑to‑end proof of concept for the WatchTower compliance platform.",
   "private": true,
   "scripts": {
-    "start": "node server/index.js",
+    "start": "node index.js",
     "postinstall": "cd server && npm install"
   },
   "engines": {
